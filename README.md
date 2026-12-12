@@ -38,6 +38,9 @@ Desenvolvedor em formação, focado em **automação de processos** e **criaçã
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/mayki-yudi-hashimoto-18982b117)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)]([https://www.instagram.com/mayki_yudi](https://www.instagram.com/maykihashimoto))
 [![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maykihashimoto.dev@gmail.com)
+<!-- Quando o canal estiver no ar, tire as marcas de comentário da linha abaixo e confira se o @ do link está certo:
+[![YouTube](https://img.shields.io/badge/YouTube-JapaScript-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@JapaScript)
+-->
 <br>
 <br>
 <div>
