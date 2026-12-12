@@ -36,7 +36,7 @@ Desenvolvedor em formação, focado em **automação de processos** e **criaçã
 
 [![Site](https://img.shields.io/badge/Site-maykihashimoto.com.br-111111?style=for-the-badge)](https://www.maykihashimoto.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://br.linkedin.com/in/mayki-yudi-hashimoto-18982b117)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mayki_yudi)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)]([https://www.instagram.com/mayki_yudi](https://www.instagram.com/maykihashimoto))
 [![Email](https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:maykihashimoto.dev@gmail.com)
 <br>
 <br>
